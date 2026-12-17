@@ -1,18 +1,18 @@
 {
     "binance_p2p": {
         "compras_buy": {
-            "primeros_5": 1061.66,
-            "ultimos_5": 1064.0,
-            "promedio": 1062.83
+            "primeros_5": 1062.88,
+            "ultimos_5": 1063.75,
+            "promedio": 1063.31
         },
         "ventas_sell": {
-            "primeros_5": 1055.96,
-            "ultimos_5": 1051.74,
-            "promedio": 1053.85
+            "primeros_5": 1060.76,
+            "ultimos_5": 1059.41,
+            "promedio": 1060.09
         }
     },
     "yadio": {
         "title": "Yadio API",
-        "price": 1055.548382
+        "price": 1060.965838
     }
 }
